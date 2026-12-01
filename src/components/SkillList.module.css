@@ -1,0 +1,15 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.empty {
+  margin: 14px 0 8px;
+  color: #9ca3af;
+  font-style: italic;
+  font-size: 0.9rem;
+}

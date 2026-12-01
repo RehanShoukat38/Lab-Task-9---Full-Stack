@@ -1,0 +1,127 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #d1e7d8;
+  border-top: 4px solid transparent;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+/* :hover cannot be written as an inline style, so this needs a CSS Module */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(21, 128, 61, 0.12);
+}
+
+.available {
+  border-top-color: #16a34a;
+}
+
+.unavailable {
+  border-top-color: #9ca3af;
+  background: #f9fafb;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffffff;
+  background: #15803d;
+}
+
+.unavailable .avatar {
+  background: #9ca3af;
+}
+
+.name {
+  margin: 0;
+  font-size: 1.15rem;
+  color: #111827;
+}
+
+.role {
+  margin: 2px 0 0;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.badge {
+  align-self: flex-start;
+  margin: 0 0 12px;
+  padding: 2px 10px;
+  background: #e5e7eb;
+  color: #4b5563;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.barTrack {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: #16a34a;
+}
+
+.unavailable .barFill {
+  background: #9ca3af;
+}
+
+.levelText {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  color: #4b5563;
+}
+
+.email {
+  margin: 4px 0 14px;
+  font-size: 0.88rem;
+  color: #374151;
+}
+
+.button {
+  margin-top: auto;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.button:hover {
+  background: #15803d;
+}
+
+.button:disabled {
+  background: #d1d5db;
+  color: #6b7280;
+  cursor: not-allowed;
+}

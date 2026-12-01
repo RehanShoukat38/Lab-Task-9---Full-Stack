@@ -1,0 +1,121 @@
+.wrapper {
+  max-width: 1000px;
+  margin: 0 auto 16px;
+  padding: 0 16px;
+}
+
+.headerRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #14532d;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.toggleBtn {
+  padding: 9px 16px;
+  border: 1px solid #15803d;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #15803d;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.toggleBtn:hover {
+  background: #15803d;
+  color: #ffffff;
+}
+
+.form {
+  margin-top: 14px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #d1e7d8;
+  border-radius: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.field input[type='text'],
+.field input[type='email'] {
+  padding: 9px 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+
+.field input[type='text']:focus,
+.field input[type='email']:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+.field input[type='range'] {
+  accent-color: #16a34a;
+  margin-top: 6px;
+}
+
+.checkboxField {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+  padding-top: 18px;
+}
+
+.checkboxField input {
+  accent-color: #16a34a;
+  width: 16px;
+  height: 16px;
+}
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submitBtn {
+  padding: 9px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #16a34a;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submitBtn:hover {
+  background: #15803d;
+}

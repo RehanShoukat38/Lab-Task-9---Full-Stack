@@ -1,0 +1,35 @@
+.grid {
+  max-width: 1000px;
+  margin: 0 auto 32px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.note {
+  margin: 0 0 14px;
+  padding: 6px 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.emptyWrap {
+  max-width: 1000px;
+  margin: 0 auto 32px;
+  padding: 0 16px;
+}
+
+.emptyText {
+  background: #ffffff;
+  border: 1px solid #d1e7d8;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  color: #4b5563;
+  margin: 0;
+}
